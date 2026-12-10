@@ -1,194 +1,58 @@
-
 <%@ page contentType="text/html;charset=UTF-8" %>
 
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>PixelStore | Périphériques</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet">
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-          rel="stylesheet">
-
-    <link rel="stylesheet" href="assets/css/client.css?v=2">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelStore | Catalogue 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/catalogue.css">
 </head>
-
-<body>
-
-    <jsp:include page="includes/header.jsp" />
-
-    <main class="container">
-
-        <section class="hero-section">
-
-            <div class="row align-items-center">
-
-                <div class="col-md-9">
-
-                    <span class="eyebrow text-info">
-                        Accessoires et équipements
-                    </span>
-
-                    <h1 class="mt-3">
-                        Améliorez votre expérience.
-                    </h1>
-
-                    <p>
-                        Complétez votre installation avec
-                        des accessoires informatiques
-                        performants et modernes.
-                    </p>
-
+<body class="catalogue-page">
+    <jsp:include page="includes/catalogue-header.jsp" />
+    <main class="catalogue-main">
+        <section class="catalogue-hero">
+            <div class="container catalogue-hero-content">
+                <div>
+                    <h1>Catalogue des articles</h1>
+                    <p>Découvrez notre sélection de produits</p>
+                    <div class="catalogue-hero-line" aria-hidden="true"></div>
                 </div>
-
-                <div class="col-md-3 text-center">
-                    <i class="bi bi-display hero-icon"></i>
+                <div class="shopping-bags" aria-hidden="true">
+                    <span class="shopping-bag shopping-bag-dark"></span>
+                    <span class="shopping-bag shopping-bag-light"></span>
                 </div>
-
             </div>
-
         </section>
-
-        <div class="d-flex justify-content-between
-                    align-items-center mb-4">
-
-            <div>
-
-                <h2 class="section-title">
-                    Nos produits
-                </h2>
-
-                <p class="section-description mb-0">
-                    Accessoires et périphériques informatiques.
-                </p>
-
+        <section class="container catalogue-content" aria-label="Produits du catalogue 2">
+            <div class="catalogue-table-shell">
+                <div class="catalogue-table-scroll">
+                    <table class="catalogue-product-table">
+                        <thead><tr><th>Article</th><th>Description</th><th>Prix</th><th>Ajouter</th></tr></thead>
+                        <tbody>
+                            <tr>
+                                <td><div class="catalogue-product"><span class="catalogue-product-icon"><i class="bi bi-keyboard" aria-hidden="true"></i></span><strong class="catalogue-product-name">Clavier mécanique</strong></div></td>
+                                <td>Switches Cherry MX</td>
+                                <td class="catalogue-price">89.99 €</td>
+                                <td><a href="Ajouter?id=3" class="catalogue-add-button"><i class="bi bi-cart-plus" aria-hidden="true"></i>Ajouter au panier</a></td>
+                            </tr>
+                            <tr>
+                                <td><div class="catalogue-product"><span class="catalogue-product-icon"><i class="bi bi-display" aria-hidden="true"></i></span><strong class="catalogue-product-name">Écran 24&quot;</strong></div></td>
+                                <td>Full HD, 144Hz</td>
+                                <td class="catalogue-price">199.99 €</td>
+                                <td><a href="Ajouter?id=4" class="catalogue-add-button"><i class="bi bi-cart-plus" aria-hidden="true"></i>Ajouter au panier</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
-
-            <span class="badge bg-light text-dark border p-2">
-                Page 2 / 2
-            </span>
-
-        </div>
-
-        <div class="table-responsive content-card p-3">
-
-            <table class="table store-table mb-0">
-
-                <thead>
-                    <tr>
-                        <th>Article</th>
-                        <th>Description</th>
-                        <th>Prix</th>
-                        <th>Action</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-
-                    <tr>
-
-                        <td>
-                            <div class="d-flex align-items-center gap-3">
-
-                                <div class="small-product-icon">
-                                    <i class="bi bi-keyboard"></i>
-                                </div>
-
-                                <strong>Clavier mécanique</strong>
-
-                            </div>
-                        </td>
-
-                        <td class="text-secondary">
-                            Switches Cherry MX
-                        </td>
-
-                        <td>
-                            <strong>89.99 €</strong>
-                        </td>
-
-                        <td>
-                            <a href="Ajouter?id=3"
-                               class="btn-store">
-
-                                <i class="bi bi-cart-plus"></i>
-                                Ajouter au panier
-
-                            </a>
-                        </td>
-
-                    </tr>
-
-                    <tr>
-
-                        <td>
-                            <div class="d-flex align-items-center gap-3">
-
-                                <div class="small-product-icon">
-                                    <i class="bi bi-display"></i>
-                                </div>
-
-                                <strong>Écran 24"</strong>
-
-                            </div>
-                        </td>
-
-                        <td class="text-secondary">
-                            Full HD, 144Hz
-                        </td>
-
-                        <td>
-                            <strong>199.99 €</strong>
-                        </td>
-
-                        <td>
-                            <a href="Ajouter?id=4"
-                               class="btn-store">
-
-                                <i class="bi bi-cart-plus"></i>
-                                Ajouter au panier
-
-                            </a>
-                        </td>
-
-                    </tr>
-
-                </tbody>
-
-            </table>
-
-        </div>
-
-        <div class="d-flex justify-content-center
-                    align-items-center gap-2 mt-4">
-
-            <a href="catalogue1.jsp"
-               class="btn-store-outline">
-
-                <i class="bi bi-arrow-left"></i>
-                Retour
-
-            </a>
-
-            <a href="catalogue1.jsp"
-               class="btn-store-outline">1</a>
-
-            <span class="btn-store">2</span>
-
-        </div>
-
+            <div class="catalogue-pagination">
+                <a href="catalogue1.jsp" class="catalogue-page-button"><i class="bi bi-arrow-left" aria-hidden="true"></i>Précédent</a>
+            </div>
+        </section>
     </main>
-
-    <jsp:include page="includes/footer.jsp" />
-
+    <jsp:include page="includes/catalogue-footer.jsp" />
 </body>
 </html>
