@@ -11,9 +11,10 @@
 
                 <a class="store-brand"
                    href="<%= request.getContextPath() %>/catalogue1.jsp">
-
-                    <i class="bi bi-cpu-fill"></i>
-                    Tech<span>Store</span>
+                    <img src="<%= request.getContextPath() %>/assets/images/logo-pixelstore.png"
+                         class="brand-logo brand-logo--footer"
+                         height="34"
+                         alt="PixelStore">
 
                 </a>
 
@@ -49,7 +50,7 @@
 
         <p class="text-center small mb-0">
             &copy; <%= java.time.Year.now().getValue() %>
-            TechStore. Tous droits réservés.
+            PixelStore. Tous droits réservés.
         </p>
 
     </div>

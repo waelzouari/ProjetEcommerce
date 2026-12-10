@@ -19,7 +19,7 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>TechStore | Connexion administrateur</title>
+    <title>PixelStore | Connexion administrateur</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
           rel="stylesheet">
@@ -28,7 +28,7 @@
           rel="stylesheet">
 
     <link rel="stylesheet"
-          href="<%= request.getContextPath() %>/assets/css/login.css">
+          href="<%= request.getContextPath() %>/assets/css/login.css?v=2">
 
 </head>
 
@@ -39,8 +39,10 @@
         <div class="login-wrapper">
 
             <div class="login-brand">
-                <i class="bi bi-cpu-fill"></i>
-                Tech<span>Store</span>
+                <img src="<%= request.getContextPath() %>/assets/images/logo-pixelstore.png"
+                     class="brand-logo brand-logo--login"
+                     height="58"
+                     alt="PixelStore">
             </div>
 
             <div class="login-card">
@@ -155,7 +157,7 @@
             <div class="login-footer">
 
                 &copy; <%= java.time.Year.now().getValue() %>
-                TechStore — Administration
+                PixelStore — Administration
 
             </div>
 
