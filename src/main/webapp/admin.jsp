@@ -84,7 +84,7 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>TechStore | Administration</title>
+    <title>PixelStore | Administration</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
           rel="stylesheet">
@@ -92,7 +92,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
           rel="stylesheet">
 
-    <link rel="stylesheet" href="assets/css/admin.css">
+    <link rel="stylesheet" href="assets/css/admin.css?v=2">
 
 </head>
 
@@ -103,9 +103,10 @@
     <aside class="sidebar">
 
         <a href="admin.jsp" class="sidebar-brand">
-
-            <i class="bi bi-cpu-fill"></i>
-            Tech<span>Store</span>
+            <img src="<%= request.getContextPath() %>/assets/images/logo-pixelstore.png"
+                 class="brand-logo brand-logo--admin"
+                 height="36"
+                 alt="PixelStore">
 
         </a>
 
@@ -645,7 +646,7 @@
         <footer class="admin-footer">
 
             &copy; <%= java.time.Year.now().getValue() %>
-            TechStore — Administration | Java EE MVC
+            PixelStore — Administration | Java EE MVC
 
         </footer>
 

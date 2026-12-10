@@ -19,8 +19,10 @@
 
         <a class="store-brand"
            href="<%= contexte %>/catalogue1.jsp">
-            <i class="bi bi-cpu-fill"></i>
-            Tech<span>Store</span>
+            <img src="<%= contexte %>/assets/images/logo-pixelstore.png"
+                 class="brand-logo"
+                 height="38"
+                 alt="PixelStore">
         </a>
 
         <button class="navbar-toggler"
@@ -40,14 +42,14 @@
                     <%= pageActuelle.equals("/catalogue1.jsp")
                     ? "active" : "" %>"
                    href="<%= contexte %>/catalogue1.jsp">
-                    Catalogue 1
+                    Ordinateurs
                 </a>
 
                 <a class="store-nav-link
                     <%= pageActuelle.equals("/catalogue2.jsp")
                     ? "active" : "" %>"
                    href="<%= contexte %>/catalogue2.jsp">
-                    Catalogue 2
+                    Périphériques
                 </a>
 
             </div>
