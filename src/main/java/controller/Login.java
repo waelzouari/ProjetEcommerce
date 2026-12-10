@@ -32,7 +32,7 @@ public class Login extends HttpServlet {
         String login = request.getParameter("login");
         String password = request.getParameter("password");
 
-        if ("admin".equals(login) && "Admin@123".equals(password)) {
+        if ("admin".equals(login) && "admin".equals(password)) {
 
             HttpSession session = request.getSession();
 
