@@ -17,9 +17,7 @@ import model.Commande;
 @WebServlet("/Commander")
 public class Commander extends HttpServlet {
 
-    protected void doPost(HttpServletRequest request,
-                          HttpServletResponse response)
-            throws ServletException, IOException {
+    protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 
         request.setCharacterEncoding("UTF-8");
 
@@ -41,28 +39,20 @@ public class Commander extends HttpServlet {
 
         synchronized (session) {
 
-            Vector<Article> panier =
-                (Vector<Article>) session.getAttribute("panier");
+            Vector<Article> panier = (Vector<Article>) session.getAttribute("panier");
 
             if (panier == null || panier.isEmpty()) {
                 response.sendRedirect("afficherPanier.jsp");
                 return;
             }
 
-            Commande commande = new Commande(
-                nom,
-                prenom,
-                tel,
-                adresse,
-                new Vector<Article>(panier)
-            );
+            Commande commande = new Commande(nom, prenom, tel, adresse, new Vector<Article>(panier));
 
             ServletContext application = getServletContext();
 
             synchronized (application) {
 
-                Vector<Commande> commandes =
-                    (Vector<Commande>) application.getAttribute("commandes");
+                Vector<Commande> commandes = (Vector<Commande>) application.getAttribute("commandes");
 
                 if (commandes == null) {
                     commandes = new Vector<Commande>();

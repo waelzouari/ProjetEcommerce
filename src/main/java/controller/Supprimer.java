@@ -16,9 +16,7 @@ import model.Article;
 @WebServlet("/Supprimer")
 public class Supprimer extends HttpServlet {
 
-    protected void doGet(HttpServletRequest request,
-                         HttpServletResponse response)
-            throws ServletException, IOException {
+    protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 
         int index = Integer.parseInt(request.getParameter("index"));
 

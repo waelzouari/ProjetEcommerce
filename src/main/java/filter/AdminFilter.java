@@ -16,16 +16,11 @@ import jakarta.servlet.http.HttpSession;
 public class AdminFilter implements Filter {
 
     @Override
-    public void doFilter(ServletRequest request,
-                         ServletResponse response,
-                         FilterChain chain)
-            throws IOException, ServletException {
+    public void doFilter(ServletRequest request, ServletResponse response, FilterChain chain) throws IOException, ServletException {
 
-        HttpServletRequest req =
-            (HttpServletRequest) request;
+        HttpServletRequest req = (HttpServletRequest) request;
 
-        HttpServletResponse res =
-            (HttpServletResponse) response;
+        HttpServletResponse res = (HttpServletResponse) response;
 
         HttpSession session = req.getSession(false);
 
@@ -37,17 +32,13 @@ public class AdminFilter implements Filter {
         res.setHeader("Pragma", "no-cache");
         res.setDateHeader("Expires", 0);
 
-        if (session != null
-                && Boolean.TRUE.equals(
-                    session.getAttribute("adminConnecte"))) {
+        if (session != null && Boolean.TRUE.equals(session.getAttribute("adminConnecte"))) {
 
             chain.doFilter(request, response);
 
         } else {
 
-            res.sendRedirect(
-                req.getContextPath() + "/login.jsp"
-            );
+            res.sendRedirect(req.getContextPath() + "/login.jsp");
         }
     }
 }

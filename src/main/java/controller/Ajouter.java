@@ -16,9 +16,7 @@ import model.Article;
 @WebServlet("/Ajouter")
 public class Ajouter extends HttpServlet {
 
-    protected void doGet(HttpServletRequest request,
-                         HttpServletResponse response)
-            throws ServletException, IOException {
+    protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 
         int id = Integer.parseInt(request.getParameter("id"));
 
@@ -44,8 +42,7 @@ public class Ajouter extends HttpServlet {
 
         HttpSession session = request.getSession();
 
-        Vector<Article> panier =
-                (Vector<Article>) session.getAttribute("panier");
+        Vector<Article> panier = (Vector<Article>) session.getAttribute("panier");
 
         if (panier == null) {
             panier = new Vector<Article>();
