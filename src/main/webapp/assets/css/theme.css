@@ -37,8 +37,7 @@ body { font-family: 'Inter', sans-serif; }
     object-fit: contain;
 }
 
-.brand-logo--footer,
-.brand-logo--admin {
+.brand-logo--footer {
     box-sizing: content-box;
     padding: 7px 10px;
     border-radius: 10px;
